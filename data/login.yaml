@@ -1,0 +1,8 @@
+valid:
+  username: "Admin"
+  password: "admin123"
+invalid:
+  username: "Admin"
+  password: "wrong123"
+  expected_error: "Invalid credentials"
+
