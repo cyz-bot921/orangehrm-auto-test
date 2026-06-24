@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# Test output
+report/
+logs/
+screenshots/
+
+# Pytest cache
+.pytest_cache/
+
+# System files
+.DS_Store
+Thumbs.db
